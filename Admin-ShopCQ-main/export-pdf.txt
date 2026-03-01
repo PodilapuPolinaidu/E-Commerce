@@ -1,0 +1,1 @@
+This is a placeholder for the exported PDF file. To generate a real PDF, use the export PDF feature in your admin dashboard. 

@@ -1,0 +1,4 @@
+orderNumber,userName,userEmail,status,totalAmount,orderDate,items
+1001,John Doe,john@example.com,DELIVERED,1200,2024-07-01,"Shirt:2;Jeans:1"
+1002,Jane Smith,jane@example.com,PENDING,800,2024-07-02,"Dress:1"
+1003,Bob Johnson,bob@example.com,CANCELLED,500,2024-07-03,"T-shirt:1;Shorts:2"
